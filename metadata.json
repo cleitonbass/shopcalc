@@ -1,0 +1,8 @@
+{
+  "name": "SmartCart Tracker",
+  "description": "Aplicativo para gerenciar compras e orçamentos em tempo real, com exportação e histórico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
